@@ -16,4 +16,3 @@ Load `dist/` as an unpacked extension in `chrome://extensions` (Developer mode),
 ```bash
 npx tsx scripts/demo-browser.ts
 ```
-

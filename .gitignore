@@ -1,0 +1,21 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+*.zip
+*.crx
+
+# Test & evaluation artifacts
+test-results/
+playwright-report/
+coverage/
+.vitest/
+graphify-out/cache/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+.env
+.env.*
